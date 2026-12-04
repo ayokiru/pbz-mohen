@@ -56,6 +56,13 @@ if __name__ == "__main__":
     # blades only: the black blades, every weapon keeps its own trails (same pak name, it replaces the main file)
     r["weapons"] = [{"base": w["base"], "blade_color": w["blade_color"]} for w in recipe(catalog)["weapons"]
                     if "blade_color" in w]
+    # crimson: the same trails in their own red and black, no ink recolor, every weapon keeps its own look
+    crimson = recipe(catalog)
+    for w in crimson["weapons"]:
+        w.pop("trail_color", None)
+        w.pop("blade_color", None)
+    out.with_name("mohen-crimson.json").write_text(json.dumps(crimson, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print("mohen-crimson.json")
     blades = out.with_name("mohen-blades-only.json")
     blades.write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(blades.name, len(r["weapons"]), "weapons")

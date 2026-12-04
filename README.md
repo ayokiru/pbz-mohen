@@ -65,6 +65,8 @@ If you only want some weapons, every weapon also has its own zip in the [release
 
 To keep every weapon's own look and get only the trails, install [Mohen_TrailsOnly_1.0.zip](https://github.com/ayokiru/pbz-mohen/releases/latest/download/Mohen_TrailsOnly_1.0.zip) instead of the main file. The blades stay as they are in the game, with no black recolor. The same zip has a `Per weapon` folder too: to get the trails on only some weapons, copy their folders' files into `~mods` instead of the whole thing.
 
+For red instead of ink, install [Mohen_Crimson_1.0.zip](https://github.com/ayokiru/pbz-mohen/releases/download/crimson-1.0/Mohen_Crimson_1.0.zip) instead of the main file: the same trails in their own red and black, and the blades keep their colors. It has a `Per weapon` folder too.
+
 For plain black blades with the game's own trails, install [Mohen_BladesOnly_1.0.zip](https://github.com/ayokiru/pbz-mohen/releases/download/blades-only-1.0/Mohen_BladesOnly_1.0.zip) instead of the main file. It has a `Per weapon` folder too.
 
 A heavy attack with enough Sha-Chi makes a blue flash on Soul's chest, and the Sanguine's Sha-Chi dash and Chi-Infused Blade glow blue too. [BlackShaChiFlash_1.0.zip](https://github.com/ayokiru/pbz-mohen/releases/download/black-shachi-flash-1.0/BlackShaChiFlash_1.0.zip) turns all of that black. It works with or without Mohen, so install it next to the main file. [`tools/build_black_flash.py`](tools/build_black_flash.py) builds it.
